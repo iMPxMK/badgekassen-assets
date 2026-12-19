@@ -1,0 +1,482 @@
+{
+ "runde": "r113",
+ "base": "http://localhost:3000",
+ "at": "2026-12-01T11:50:11.810Z",
+ "widths": [
+  390,
+  768,
+  1280,
+  1440
+ ],
+ "pages": [
+  {
+   "id": "forside",
+   "name": "Forsiden (ny bruker: introen)",
+   "url": "/",
+   "shots": {
+    "390": {
+     "file": "forside-390.jpg",
+     "quiet": true,
+     "waited": 3815,
+     "h": 4500,
+     "cut": true
+    },
+    "768": {
+     "file": "forside-768.jpg",
+     "quiet": true,
+     "waited": 4621,
+     "h": 4500,
+     "cut": true
+    },
+    "1280": {
+     "file": "forside-1280.jpg",
+     "quiet": true,
+     "waited": 4220,
+     "h": 4500,
+     "cut": true
+    },
+    "1440": {
+     "file": "forside-1440.jpg",
+     "quiet": true,
+     "waited": 4110,
+     "h": 4500,
+     "cut": true
+    }
+   }
+  },
+  {
+   "id": "forside-boks",
+   "name": "Forsiden med en boks tatt ut av hyllen («Ta ut boksen»)",
+   "url": "/",
+   "shots": {
+    "390": {
+     "file": "forside-boks-390.jpg",
+     "quiet": true,
+     "waited": 0,
+     "note": "boksen står (hyllen hviler)",
+     "h": 4500,
+     "cut": true
+    },
+    "768": {
+     "file": "forside-boks-768.jpg",
+     "quiet": true,
+     "waited": 0,
+     "note": "boksen står (hyllen hviler)",
+     "h": 4500,
+     "cut": true
+    },
+    "1280": {
+     "file": "forside-boks-1280.jpg",
+     "quiet": true,
+     "waited": 0,
+     "note": "boksen står (hyllen hviler)",
+     "h": 4500,
+     "cut": true
+    },
+    "1440": {
+     "file": "forside-boks-1440.jpg",
+     "quiet": true,
+     "waited": 0,
+     "note": "boksen står (hyllen hviler)",
+     "h": 4500,
+     "cut": true
+    }
+   }
+  },
+  {
+   "id": "detalj",
+   "name": "En åpen detalj (/spill/491620, første rad)",
+   "url": "/spill/491620",
+   "shots": {
+    "390": {
+     "file": "detalj-390.jpg",
+     "quiet": true,
+     "waited": 4216,
+     "h": 4500,
+     "cut": true,
+     "layer": true
+    },
+    "768": {
+     "file": "detalj-768.jpg",
+     "quiet": true,
+     "waited": 4718,
+     "h": 4412,
+     "cut": false,
+     "layer": true
+    },
+    "1280": {
+     "file": "detalj-1280.jpg",
+     "quiet": true,
+     "waited": 4210,
+     "h": 4500,
+     "cut": true
+    },
+    "1440": {
+     "file": "detalj-1440.jpg",
+     "quiet": true,
+     "waited": 4308,
+     "h": 4500,
+     "cut": true
+    }
+   }
+  },
+  {
+   "id": "craft",
+   "name": "/craft",
+   "url": "/craft",
+   "shots": {
+    "390": {
+     "file": "craft-390.jpg",
+     "quiet": true,
+     "waited": 4217,
+     "h": 3150,
+     "cut": false
+    },
+    "768": {
+     "file": "craft-768.jpg",
+     "quiet": true,
+     "waited": 4315,
+     "h": 2429,
+     "cut": false
+    },
+    "1280": {
+     "file": "craft-1280.jpg",
+     "quiet": true,
+     "waited": 4310,
+     "h": 2159,
+     "cut": false
+    },
+    "1440": {
+     "file": "craft-1440.jpg",
+     "quiet": true,
+     "waited": 4310,
+     "h": 2259,
+     "cut": false
+    }
+   }
+  },
+  {
+   "id": "profil-tom",
+   "name": "/profil (tom)",
+   "url": "/profil",
+   "shots": {
+    "390": {
+     "file": "profil-tom-390.jpg",
+     "quiet": true,
+     "waited": 4817,
+     "h": 1299,
+     "cut": false
+    },
+    "768": {
+     "file": "profil-tom-768.jpg",
+     "quiet": true,
+     "waited": 4715,
+     "h": 1024,
+     "cut": false
+    },
+    "1280": {
+     "file": "profil-tom-1280.jpg",
+     "quiet": true,
+     "waited": 5011,
+     "h": 800,
+     "cut": false
+    },
+    "1440": {
+     "file": "profil-tom-1440.jpg",
+     "quiet": true,
+     "waited": 5013,
+     "h": 900,
+     "cut": false
+    }
+   }
+  },
+  {
+   "id": "profil-ferdig",
+   "name": "/profil (ferdig lest, Steam-stubben)",
+   "url": "/profil",
+   "shots": {
+    "390": {
+     "file": "profil-ferdig-390.jpg",
+     "quiet": true,
+     "waited": 2908,
+     "h": 4500,
+     "cut": true
+    },
+    "768": {
+     "file": "profil-ferdig-768.jpg",
+     "quiet": true,
+     "waited": 3519,
+     "h": 4500,
+     "cut": true
+    },
+    "1280": {
+     "file": "profil-ferdig-1280.jpg",
+     "quiet": true,
+     "waited": 3405,
+     "h": 4500,
+     "cut": true
+    },
+    "1440": {
+     "file": "profil-ferdig-1440.jpg",
+     "quiet": true,
+     "waited": 3809,
+     "h": 4500,
+     "cut": true
+    }
+   }
+  },
+  {
+   "id": "mine-kort-inventar",
+   "name": "Mine kort: «Alt i inventaret»",
+   "url": "/profil#inventar",
+   "shots": {
+    "390": {
+     "file": "mine-kort-inventar-390.jpg",
+     "quiet": true,
+     "waited": 2916,
+     "note": "inventaret lest: «Alt i inventaret 66»",
+     "h": 4500,
+     "cut": true
+    },
+    "768": {
+     "file": "mine-kort-inventar-768.jpg",
+     "quiet": true,
+     "waited": 2410,
+     "note": "inventaret lest: «Alt i inventaret 66»",
+     "h": 4500,
+     "cut": true
+    },
+    "1280": {
+     "file": "mine-kort-inventar-1280.jpg",
+     "quiet": true,
+     "waited": 2304,
+     "note": "inventaret lest: «Alt i inventaret 66»",
+     "h": 4500,
+     "cut": true
+    },
+    "1440": {
+     "file": "mine-kort-inventar-1440.jpg",
+     "quiet": true,
+     "waited": 3211,
+     "note": "inventaret lest: «Alt i inventaret 66»",
+     "h": 4500,
+     "cut": true
+    }
+   }
+  },
+  {
+   "id": "mine-kort",
+   "name": "Mine kort: «Kort» (etter at inventaret er lest)",
+   "url": "/profil#kort",
+   "shots": {
+    "390": {
+     "file": "mine-kort-390.jpg",
+     "quiet": true,
+     "waited": 3211,
+     "note": "antallet i bryteren: 66",
+     "h": 864,
+     "cut": false
+    },
+    "768": {
+     "file": "mine-kort-768.jpg",
+     "quiet": true,
+     "waited": 2106,
+     "note": "antallet i bryteren: 66",
+     "h": 1024,
+     "cut": false
+    },
+    "1280": {
+     "file": "mine-kort-1280.jpg",
+     "quiet": true,
+     "waited": 1905,
+     "note": "antallet i bryteren: 66",
+     "h": 907,
+     "cut": false
+    },
+    "1440": {
+     "file": "mine-kort-1440.jpg",
+     "quiet": true,
+     "waited": 3207,
+     "note": "antallet i bryteren: 66",
+     "h": 907,
+     "cut": false
+    }
+   }
+  },
+  {
+   "id": "sporsmal",
+   "name": "/sporsmal",
+   "url": "/sporsmal",
+   "shots": {
+    "390": {
+     "file": "sporsmal-390.jpg",
+     "quiet": true,
+     "waited": 1908,
+     "h": 1990,
+     "cut": false
+    },
+    "768": {
+     "file": "sporsmal-768.jpg",
+     "quiet": true,
+     "waited": 2007,
+     "h": 1781,
+     "cut": false
+    },
+    "1280": {
+     "file": "sporsmal-1280.jpg",
+     "quiet": true,
+     "waited": 1905,
+     "h": 1834,
+     "cut": false
+    },
+    "1440": {
+     "file": "sporsmal-1440.jpg",
+     "quiet": true,
+     "waited": 1806,
+     "h": 1834,
+     "cut": false
+    }
+   }
+  },
+  {
+   "id": "personvern",
+   "name": "/personvern",
+   "url": "/personvern",
+   "shots": {
+    "390": {
+     "file": "personvern-390.jpg",
+     "quiet": true,
+     "waited": 1704,
+     "h": 3978,
+     "cut": false
+    },
+    "768": {
+     "file": "personvern-768.jpg",
+     "quiet": true,
+     "waited": 1810,
+     "h": 3760,
+     "cut": false
+    },
+    "1280": {
+     "file": "personvern-1280.jpg",
+     "quiet": true,
+     "waited": 1804,
+     "h": 3034,
+     "cut": false
+    },
+    "1440": {
+     "file": "personvern-1440.jpg",
+     "quiet": true,
+     "waited": 1804,
+     "h": 3064,
+     "cut": false
+    }
+   }
+  },
+  {
+   "id": "404",
+   "name": "404 (/finnes-ikke-111m)",
+   "url": "/finnes-ikke-111m",
+   "shots": {
+    "390": {
+     "file": "404-390.jpg",
+     "quiet": true,
+     "waited": 2110,
+     "h": 844,
+     "cut": false
+    },
+    "768": {
+     "file": "404-768.jpg",
+     "quiet": true,
+     "waited": 2108,
+     "h": 1024,
+     "cut": false
+    },
+    "1280": {
+     "file": "404-1280.jpg",
+     "quiet": true,
+     "waited": 2106,
+     "h": 800,
+     "cut": false
+    },
+    "1440": {
+     "file": "404-1440.jpg",
+     "quiet": true,
+     "waited": 2107,
+     "h": 900,
+     "cut": false
+    }
+   }
+  }
+ ],
+ "fasit": [
+  {
+   "id": "110b",
+   "page": "forside",
+   "fasit": "fasit-110b.png",
+   "real": "ekte-110b.png",
+   "screen": "skjerm-110b.png",
+   "fasitW": 390,
+   "fasitH": 720,
+   "parts": [
+    {
+     "key": "intro",
+     "name": "Introblokken",
+     "sel": ".intro-lead",
+     "fasit": "fasit-110b-intro.png",
+     "real": "ekte-110b-intro.png",
+     "diff": "diff-110b-intro.png",
+     "side": "sammen-110b-intro.png",
+     "fasitW": 390,
+     "fasitH": 322,
+     "realW": 390,
+     "realH": 310,
+     "same": false,
+     "pct": 15.1
+    }
+   ]
+  },
+  {
+   "id": "110a",
+   "page": "mine-kort",
+   "fasit": "fasit-110a.png",
+   "real": "ekte-110a.png",
+   "screen": "skjerm-110a.png",
+   "fasitW": 390,
+   "fasitH": 720,
+   "parts": [
+    {
+     "key": "felt",
+     "name": "Profilfeltet",
+     "sel": ".pf-search",
+     "fasit": "fasit-110a-felt.png",
+     "real": "ekte-110a-felt.png",
+     "diff": "diff-110a-felt.png",
+     "side": "sammen-110a-felt.png",
+     "fasitW": 390,
+     "fasitH": 89,
+     "realW": 390,
+     "realH": 48,
+     "same": false,
+     "pct": 11.8
+    },
+    {
+     "key": "bryter",
+     "name": "Bryteren",
+     "sel": "[data-mine-switch]",
+     "fasit": "fasit-110a-bryter.png",
+     "real": "ekte-110a-bryter.png",
+     "diff": "diff-110a-bryter.png",
+     "side": "sammen-110a-bryter.png",
+     "fasitW": 358,
+     "fasitH": 44,
+     "realW": 358,
+     "realH": 44,
+     "same": true,
+     "pct": 5.4
+    }
+   ]
+  }
+ ],
+ "seconds": 243
+}
